@@ -4,7 +4,7 @@ import json, os, html
 
 BASE = "https://adsense.benjaminspider.com"
 T = open("_build/template.html", encoding="utf-8").read()
-HEAD = ('<link rel="stylesheet" href="/assets/db.css?v=2">\n'
+HEAD = ('<link rel="stylesheet" href="/assets/db.css?v=3">\n'
         '<script src="/assets/db.js?v=1" defer></script>\n')
 
 

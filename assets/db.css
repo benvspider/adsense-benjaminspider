@@ -14,3 +14,5 @@
 .adb-files dt{font-weight:bold;margin-top:1.2em}
 .adb-files dd{margin:.3em 0 0 0}
 @media (max-width:700px){.adb-t thead{display:none}.adb-t tr{display:block;border-bottom:2px solid #ddd;padding:6px 0}.adb-t td{display:block;border:0;padding:2px 8px}.adb-t td::before{content:attr(data-l) ": ";font-weight:bold}}
+.adb input.adb-q[type=search]{background:#fff !important;color:#222 !important;border:1px solid #bbb !important}
+.adb .adb-pager button{background:#fff !important;color:#222 !important;border:1px solid #bbb !important;padding:6px 12px !important;font-size:14px !important}
