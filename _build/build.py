@@ -33,10 +33,10 @@ def table(src, cols):
 DBS = [
     dict(slug="blocked-ads", title="Blocked Ads", data="blocked-ads.json",
          cols=[["d", "Domain"], ["a", "Ad account"], ["v", "Advertiser"], ["g", "Categories"],
-               ["r", "Review"], ["s", "Status before block"], ["c", "Creative ID"]],
+               ["r", "Review"], ["s", "AdSense status when blocked"], ["c", "Creative ID"]],
          text="Every ad I have blocked in the AdSense Ad review center, one row per ad. Each row shows the domain the ad "
               "sent readers to, the Google Ads account that ran it, the advertiser Google detected, the ad's categories, "
-              "the review it was blocked in, and its status before the block (still waiting for review, or allowed). "
+              "the review it was blocked in, and the status AdSense had given the ad when I blocked it: Unreviewed means it was running while still in Google's review queue, Allowed means it had been allowed to run. Every ad here is blocked. "
               "The creative ID is Google's ID for the ad itself.",
          blurb="Every ad I have blocked from the Ad review center, with the domain, ad account, advertiser, categories, "
                "the review it was blocked in, and Google's creative ID."),
