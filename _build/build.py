@@ -40,6 +40,13 @@ DBS = [
               "The creative ID is Google's ID for the ad itself.",
          blurb="Every ad I have blocked from the Ad review center, with the domain, ad account, advertiser, categories, "
                "the review it was blocked in, and Google's creative ID."),
+    dict(slug="repeat-offenders", title="Repeat Offenders", data="repeat-offenders.json",
+         cols=[["v", "Advertiser"], ["n", "Ad accounts"], ["b", "Blocked ads"], ["d", "Domains"]],
+         text="Advertisers that keep coming back. Google detects the advertiser behind each ad, and these advertisers "
+              "have had junk ads blocked under two or more different Google Ads accounts. When one account is banned, "
+              "the same advertiser often returns with a new account or a new domain. The counts come from my Blocked Ads "
+              "database.",
+         blurb="Advertisers whose junk ads came back under two or more Google Ads accounts."),
     dict(slug="banned-accounts", title="Banned Ad Accounts", data="banned-accounts.json",
          cols=[["n", "Ad account"], ["d", "Domain"], ["b", "Banned in review"]],
          text="Google Ads accounts I have banned outright. An account is banned once it shows two or more junk ads. "
