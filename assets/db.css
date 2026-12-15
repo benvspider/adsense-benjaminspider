@@ -1,0 +1,16 @@
+.adb-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:1em 0}
+.adb-q{flex:1 1 260px;padding:8px 10px;border:1px solid #ccc;border-radius:3px;font-size:16px}
+.adb-count{font-size:14px;color:#555}
+.adb-wrap{overflow-x:auto}
+.adb-t{width:100%;border-collapse:collapse;font-size:14px}
+.adb-t th{text-align:left;background:#f2eded;cursor:pointer;white-space:nowrap;padding:8px;border-bottom:2px solid #ddd}
+.adb-t th[aria-sort=ascending]::after{content:" \25B2";font-size:10px}
+.adb-t th[aria-sort=descending]::after{content:" \25BC";font-size:10px}
+.adb-t td{padding:6px 8px;border-bottom:1px solid #eee;vertical-align:top;word-break:break-word}
+.adb-t tbody tr:nth-child(even){background:#fcfafa}
+.adb-pager{margin:1em 0;display:flex;gap:10px;align-items:center;font-size:14px}
+.adb-pager button{padding:6px 12px;border:1px solid #ccc;background:#fff;border-radius:3px;cursor:pointer}
+.adb-pager button:disabled{opacity:.4;cursor:default}
+.adb-files dt{font-weight:bold;margin-top:1.2em}
+.adb-files dd{margin:.3em 0 0 0}
+@media (max-width:700px){.adb-t thead{display:none}.adb-t tr{display:block;border-bottom:2px solid #ddd;padding:6px 0}.adb-t td{display:block;border:0;padding:2px 8px}.adb-t td::before{content:attr(data-l) ": ";font-weight:bold}}
