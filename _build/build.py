@@ -41,10 +41,11 @@ DBS = [
          blurb="Every ad I have blocked from the Ad review center, with the domain, ad account, advertiser, categories, "
                "the review it was blocked in, and Google's creative ID."),
     dict(slug="repeat-offenders", title="Repeat Offenders", data="repeat-offenders.json",
-         cols=[["v", "Advertiser"], ["n", "Ad accounts"], ["d", "Domains"], ["b", "Blocked ads"], ["f", "First found"], ["l", "Last found"], ["s", "Status"]],
+         cols=[["v", "Advertiser"], ["y", "Why blocked"], ["g", "Categories"], ["n", "Ad accounts"], ["d", "Domains"], ["b", "Blocked ads"], ["f", "First found"], ["l", "Last found"], ["s", "Status"]],
          text="Advertisers that keep coming back. Google detects the advertiser behind each ad, and these advertisers "
               "have had junk ads blocked under 10 or more different Google Ads accounts, or across 3 or more domains. "
               "When one account is banned, the same advertiser often returns with a new account or a new domain. "
+              "Why blocked is the kind of junk its ads led to, and categories are the ones Google gave its ads most often. "
               "First found and last found are the reviews where its ads were first and most recently blocked. "
               "An advertiser with no new blocked ads for over a month is marked Archived but stays on the list. "
               "The counts come from my Blocked Ads database.",
