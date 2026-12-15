@@ -74,6 +74,7 @@ img.attachment-medium.size-medium {
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=GT-NGBBF62"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("set","linker",{"domains":["benjaminspider.com","adsense.benjaminspider.com"]});gtag("js",new Date());gtag("config","GT-NGBBF62");</script>
+<link href="https://benjaminspider.com/wp-content/themes/generatepress/assets/css/components/comments.min.css?ver=3.6.1" id="generate-comments-css" media="all" rel="stylesheet"/>
 </head>
 <body class="page-template-default page wp-custom-logo wp-embed-responsive wp-theme-generatepress post-image-aligned-center slideout-enabled slideout-mobile sticky-menu-no-transition no-sidebar nav-below-header separate-containers header-aligned-left dropdown-hover" itemscope="" itemtype="https://schema.org/WebPage">
 <a class="screen-reader-text skip-link" href="#content" title="Skip to content">Skip to content</a> <nav aria-label="Primary" class="has-branding main-navigation nav-align-right sub-menu-right" id="site-navigation" itemscope="" itemtype="https://schema.org/SiteNavigationElement">
@@ -104,6 +105,24 @@ img.attachment-medium.size-medium {
 </div>
 </div>
 </article>
+
+<div class="comments-area">
+<div id="disqus_thread"></div>
+<script>
+var disqus_config = function () {
+    this.page.url = "https://adsense.benjaminspider.com/";
+    this.page.identifier = "https://adsense.benjaminspider.com/";
+    this.page.title = "AdSense Blog";
+};
+(function() {
+    var d = document, s = d.createElement('script');
+    s.src = 'https://https-benjaminspider-com.disqus.com/embed.js';
+    s.async = true;
+    s.setAttribute('data-timestamp', +new Date());
+    (d.head || d.body).appendChild(s);
+})();
+</script>
+</div>
 </main>
 </div>
 </div>
