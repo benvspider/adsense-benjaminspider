@@ -128,6 +128,7 @@ for p in POSTS:
             f' · Category: {catlink(p)}</div>')
     art = (f'<article class="post type-post status-publish"><div class="inside-article"><header class="entry-header">'
            f'<h1 class="entry-title" itemprop="headline">{html.escape(p["title"])}</h1>{meta}</header>'
+           f'<div class="featured-image page-header-image-single"><img src="/{p["slug"]}/{p["og"]}" alt="{html.escape(p["alt"], quote=True)}" width="1200" height="629" style="width:100%;height:auto"/></div>'
            f'<div class="entry-content" itemprop="text">{body}</div>'
            f'<footer class="entry-meta"><span class="tags-links">Tags: {taglinks(p)}</span></footer></div></article>')
     img = url + p["og"]
@@ -142,7 +143,7 @@ for p in POSTS:
     write(p["slug"], p["title"], p["desc"], art, head)
 
 def feed(ps):
-    return "".join(f'<div class="post-summary" style="margin-bottom:1.5em"><h2 class="entry-title" style="margin-bottom:4px">'
+    return "".join(f'<div class="post-summary" style="margin-bottom:1.5em"><a href="/{p["slug"]}/"><img src="/{p["slug"]}/{p["og"]}" alt="{html.escape(p["alt"], quote=True)}" width="1200" height="629" style="width:100%;height:auto;margin-bottom:8px"/></a><h2 class="entry-title" style="margin-bottom:4px">'
                    f'<a href="/{p["slug"]}/">{html.escape(p["title"])}</a></h2>'
                    f'<div class="entry-meta" style="font-size:16px">{nice(p["date"])} · {catlink(p)}</div>'
                    f'<p>{html.escape(p["excerpt"])}</p></div>' for p in ps)
