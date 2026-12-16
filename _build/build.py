@@ -168,3 +168,15 @@ for c, ps in cats.items():
 for t, ps in tags.items():
     listpage(f"tag/{slugify(t)}", f"Tag: {t}", f"Posts tagged {t}.", "", ps)
 print("built", len(POSTS), "posts,", len(cats), "categories,", len(tags), "tags")
+
+# ---- sitemap.xml and robots.txt ----
+urls = [("", POSTS[0]["date"] if POSTS else None), ("adsense-files", None)] + [(d["slug"], None) for d in DBS]
+urls += [(p["slug"], p["date"]) for p in POSTS]
+urls += [(f"category/{slugify(c)}", None) for c in cats] + [(f"tag/{slugify(t)}", None) for t in tags]
+sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+for u, d in urls:
+    sm.append(f"<url><loc>{BASE}/{u + '/' if u else ''}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>")
+sm.append("</urlset>")
+open("sitemap.xml", "w", encoding="utf-8").write("\n".join(sm) + "\n")
+open("robots.txt", "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+print("sitemap", len(urls), "urls")
