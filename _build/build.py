@@ -126,9 +126,10 @@ for p in POSTS:
     body = open(f"_build/posts/{p['slug']}.html", encoding="utf-8").read()
     meta = (f'<div class="entry-meta">Published: <time datetime="{p["date"]}">{nice(p["date"])}</time>'
             f' · Category: {catlink(p)}</div>')
-    art = (f'<article class="post type-post status-publish"><div class="inside-article"><header class="entry-header">'
+    art = (f'<article class="post type-post status-publish"><div class="inside-article">'
+           f'<div class="featured-image page-header-image-single" style="margin-bottom:1em"><img src="/{p["slug"]}/{p["og"]}" alt="{html.escape(p["alt"], quote=True)}" width="1200" height="629" style="width:100%;height:auto"/></div>'
+           f'<header class="entry-header">'
            f'<h1 class="entry-title" itemprop="headline">{html.escape(p["title"])}</h1>{meta}</header>'
-           f'<div class="featured-image page-header-image-single"><img src="/{p["slug"]}/{p["og"]}" alt="{html.escape(p["alt"], quote=True)}" width="1200" height="629" style="width:100%;height:auto"/></div>'
            f'<div class="entry-content" itemprop="text">{body}</div>'
            f'<footer class="entry-meta"><span class="tags-links">Tags: {taglinks(p)}</span></footer></div></article>')
     img = url + p["og"]
