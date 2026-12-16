@@ -92,3 +92,77 @@ hub = ("<p>The databases behind my AdSense work. Each one is searchable, and you
        '<dl class="adb-files">' + "".join(items) + "</dl>")
 page("adsense-files", "Adsense Files", "Links to Benjamin Spider's AdSense databases.", hub, files_current=True, db=True)
 print("built", len(DBS) + 1, "pages")
+
+
+# ---- Blog posts, home feed, category and tag pages ----
+import re, datetime
+
+def slugify(t):
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+
+def nice(d):
+    x = datetime.date.fromisoformat(d)
+    return f"{x.strftime('%B')} {x.day}, {x.year}"
+
+def write(slug, title, desc, article, head=""):
+    url = f"{BASE}/{slug}/" if slug else f"{BASE}/"
+    s = (T.replace("{{TITLE}}", html.escape(title)).replace("{{DESC}}", html.escape(desc, quote=True))
+          .replace("{{URL}}", url).replace("{{ARTICLE}}", article).replace("{{HEAD}}", head)
+          .replace("{{FILES_CUR}}", "").replace("{{FILES_ARIA}}", ""))
+    out = f"{slug}/index.html" if slug else "index.html"
+    os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
+    open(out, "w", encoding="utf-8").write(s)
+
+POSTS = sorted(json.load(open("data/posts.json", encoding="utf-8")), key=lambda p: p["date"], reverse=True)
+
+def catlink(p):
+    return f'<a href="/category/{slugify(p["category"])}/">{html.escape(p["category"])}</a>'
+
+def taglinks(p):
+    return ", ".join(f'<a href="/tag/{slugify(t)}/" rel="tag">{html.escape(t)}</a>' for t in p["tags"])
+
+for p in POSTS:
+    url = f"{BASE}/{p['slug']}/"
+    body = open(f"_build/posts/{p['slug']}.html", encoding="utf-8").read()
+    meta = (f'<div class="entry-meta">Published: <time datetime="{p["date"]}">{nice(p["date"])}</time>'
+            f' · Category: {catlink(p)}</div>')
+    art = (f'<article class="post type-post status-publish"><div class="inside-article"><header class="entry-header">'
+           f'<h1 class="entry-title" itemprop="headline">{html.escape(p["title"])}</h1>{meta}</header>'
+           f'<div class="entry-content" itemprop="text">{body}</div>'
+           f'<footer class="entry-meta"><span class="tags-links">Tags: {taglinks(p)}</span></footer></div></article>')
+    img = url + p["og"]
+    alt = html.escape(p["alt"], quote=True)
+    head = (f'<meta property="og:type" content="article"/>\n<meta property="og:image" content="{img}"/>\n'
+            f'<meta property="og:image:width" content="1200"/>\n<meta property="og:image:height" content="629"/>\n'
+            f'<meta property="og:image:alt" content="{alt}"/>\n<meta property="article:published_time" content="{p["date"]}"/>\n'
+            f'<meta property="article:section" content="{html.escape(p["category"], quote=True)}"/>\n'
+            + "".join(f'<meta property="article:tag" content="{html.escape(t, quote=True)}"/>\n' for t in p["tags"])
+            + f'<meta name="twitter:card" content="summary_large_image"/>\n<meta name="twitter:image" content="{img}"/>\n'
+            f'<meta name="twitter:image:alt" content="{alt}"/>\n')
+    write(p["slug"], p["title"], p["desc"], art, head)
+
+def feed(ps):
+    return "".join(f'<div class="post-summary" style="margin-bottom:1.5em"><h2 class="entry-title" style="margin-bottom:4px">'
+                   f'<a href="/{p["slug"]}/">{html.escape(p["title"])}</a></h2>'
+                   f'<div class="entry-meta" style="font-size:16px">{nice(p["date"])} · {catlink(p)}</div>'
+                   f'<p>{html.escape(p["excerpt"])}</p></div>' for p in ps)
+
+def listpage(slug, title, desc, intro, ps):
+    art = (f'<article class="page type-page status-publish"><div class="inside-article"><header class="entry-header">'
+           f'<h1 class="entry-title" itemprop="headline">{html.escape(title)}</h1></header>'
+           f'<div class="entry-content" itemprop="text">{intro}{feed(ps)}</div></div></article>')
+    write(slug, title, desc, art)
+
+listpage("", "AdSense Blog", "Benjamin Spider's AdSense blog: daily reviews of the junk ads he blocks and the accounts he bans.",
+         "", POSTS)
+cats = {}
+tags = {}
+for p in POSTS:
+    cats.setdefault(p["category"], []).append(p)
+    for t in p["tags"]:
+        tags.setdefault(t, []).append(p)
+for c, ps in cats.items():
+    listpage(f"category/{slugify(c)}", c, f"Posts in {c}.", "", ps)
+for t, ps in tags.items():
+    listpage(f"tag/{slugify(t)}", f"Tag: {t}", f"Posts tagged {t}.", "", ps)
+print("built", len(POSTS), "posts,", len(cats), "categories,", len(tags), "tags")
