@@ -1,5 +1,36 @@
-{"date": "2026-12-16",
+{
+ "date": "2026-12-16",
  "screenshot": "_build/reviews/2026-12-16.jpg",
- "review_blocked": 135, "searched": 58, "ro_listed": 28, "search_blocked": 360, "banned": 84,
- "new_repeat_offenders": ["Agile Tech","System1","QuizDay","Ruby Labs","Çelik Çomak Games","Digital Angels","BuyerGuru","Findallapps","Ringo Top","Download Cloud","IndieTech","ABC Mobile","Nowbookinghotel"],
- "added": {"blocked-ads": 495, "repeat-offenders": 13, "banned-accounts": 84}}
+ "review_blocked": 135,
+ "searched": 58,
+ "ro_listed": 28,
+ "search_blocked": 360,
+ "banned": 84,
+ "new_repeat_offenders": [
+  "Agile Tech",
+  "System1",
+  "QuizDay",
+  "Ruby Labs",
+  "Çelik Çomak Games",
+  "Digital Angels",
+  "BuyerGuru",
+  "Findallapps",
+  "Ringo Top",
+  "Download Cloud",
+  "IndieTech",
+  "ABC Mobile",
+  "Nowbookinghotel"
+ ],
+ "added": {
+  "blocked-ads": 495,
+  "repeat-offenders": 13,
+  "banned-accounts": 84
+ },
+ "notes": [
+  "Most of the junk turned up in the repeat-offender search, not the top 1,000: 360 ads, against 135. Ai.tech alone had 73.",
+  "Fake search pages were the largest group among the newly banned accounts.",
+  "One of Yahoo's search-feed ads ran under a different advertiser name, Freelancr.",
+  "Some junk ads were sitting in Allowed, including 5 from Digital Virgo.",
+  "Nowbookinghotel's ads lead to mymetatube.com, a domain already blocked as part of the HK-kudo game network."
+ ]
+}
