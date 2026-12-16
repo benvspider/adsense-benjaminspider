@@ -44,6 +44,11 @@ if new:
 else:
     body += "<p>No new repeat offenders in this review.</p>"
 
+# --- Of note (left out when there is nothing) ---
+notes = r.get("notes", [])
+if notes:
+    body += "<h2>Of note</h2><ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in notes) + "</ul>"
+
 # --- Added to the databases (only ones that changed) ---
 DB = [("blocked-ads", "Blocked Ads"), ("repeat-offenders", "Repeat Offenders"), ("banned-accounts", "Banned Ad Accounts"),
       ("blocked-domains", "Blocked Domains"), ("unblockable-domains", "Domains AdSense Won't Block"),
