@@ -41,11 +41,15 @@ DBS = [
          blurb="Every ad I have blocked from the Ad review center, with the domain, ad account, advertiser, categories, "
                "the review it was blocked in, and Google's creative ID."),
     dict(slug="repeat-offenders", title="Repeat Offenders", data="repeat-offenders.json",
-         cols=[["v", "Advertiser"], ["y", "Why blocked"], ["g", "Categories"], ["n", "Ad accounts"], ["d", "Domains"], ["b", "Blocked ads"], ["f", "First found"], ["l", "Last found"], ["s", "Status"]],
+         cols=[["v", "Advertiser"], ["y", "Why blocked"], ["g", "Top categories"], ["fit", "Categories fit the ads"], ["cu", "Categories used"], ["cm", "Category mixes"], ["n", "Ad accounts"], ["d", "Domains"], ["b", "Blocked ads"], ["f", "First found"], ["l", "Last found"], ["s", "Status"]],
          text="Advertisers that keep coming back. Google detects the advertiser behind each ad, and these advertisers "
               "have had junk ads blocked under 10 or more different Google Ads accounts, or across 3 or more domains. "
               "When one account is banned, the same advertiser often returns with a new account or a new domain. "
-              "Why blocked is the kind of junk its ads led to, and categories are the ones Google gave its ads most often. "
+              "Why blocked is the kind of junk its ads led to. Top categories are the ones Google filed its ads under most often. "
+              "Categories fit the ads says whether those categories match where the ads actually led: a fake search page "
+              "filed under Apparel or a dating site filed under News does not fit. Categories used is how many different "
+              "categories its ads were filed under. Category mixes is how many different sets of categories its ad accounts "
+              "used. High numbers mean the advertiser keeps relabeling itself, which is how it gets past category blocks. "
               "First found and last found are the reviews where its ads were first and most recently blocked. "
               "An advertiser with no new blocked ads for over a month is marked Archived but stays on the list. "
               "The counts come from my Blocked Ads database.",
