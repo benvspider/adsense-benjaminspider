@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-17",
+ "screenshot": "_build/reviews/2026-12-17.jpg",
+ "review_blocked": 149,
+ "searched": 20,
+ "ro_listed": 20,
+ "search_blocked": 65,
+ "search_text": "Searched the 20 advertisers on my Repeat Offenders list that turn up most often, in unreviewed ads. Blocked 65 ads.",
+ "banned": 64,
+ "extra_done": [
+  "Searched the 145 ad accounts banned from December 15 to 17 for ads still waiting in unreviewed and allowed. Blocked 242 ads from 38 of them.",
+  "Blocked 3 ads I had marked as reviewed by mistake earlier in the review."
+ ],
+ "other_blocked": 245,
+ "new_repeat_offenders": ["Virvel View", "Genimous Technology", "Domain Development Corporation", "Adpeako", "GV Marketing"],
+ "added": {"blocked-ads": 459, "repeat-offenders": 5, "banned-accounts": 60},
+ "notes": [
+  "Banning an ad account did not clear its ads. 242 ads from banned accounts were still waiting: 218 in unreviewed and 24 in allowed. RightMedicareHelp USD ET had 21 left.",
+  "Pikoya Ltd had 45 ads waiting in unreviewed, the most of any repeat offender.",
+  "Three accounts banned in earlier reviews were back with new ads: cottonwardrobe-01, Instantalks(UA) and LeadingHealthAdvice.",
+  "Two ads from the CONTA ZUMBI PUSH ATIVA account led to fake reCAPTCHA pages.",
+  "centsprig.com and finishbelow.com were blocked before and were still serving ads.",
+  "digitalwelt24.com and digimaailma.com were both registered on August 6, 2026."
+ ]
+}

@@ -18,9 +18,10 @@ def pl(x, w): return f"{n(x)} {w}" + ("" if x == 1 else "s")
 done = [
     f"Reviewed the top 1,000 unreviewed ads in Prioritized for review and the top 1,000 in Most impressions. "
     f"Blocked {n(r['review_blocked'])} junk ads and marked the rest as reviewed.",
+    r.get("search_text") or (
     f"Searched {n(r['searched'])} advertisers: the {n(r['ro_listed'])} on my Repeat Offenders list and "
     f"{n(r['searched'] - r['ro_listed'])} more I keep finding. Checked both unreviewed and allowed ads. "
-    f"Blocked {n(r['search_blocked'])} ads.",
+    f"Blocked {n(r['search_blocked'])} ads."),
 ]
 if r.get("banned"):
     done.append(f"Banned {pl(r['banned'], 'ad account')} that showed two or more junk ads.")
