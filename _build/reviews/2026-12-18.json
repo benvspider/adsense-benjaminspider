@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-18",
+ "screenshot": "_build/reviews/2026-12-18.jpg",
+ "review_blocked": 152,
+ "searched": 20,
+ "ro_listed": 20,
+ "search_blocked": 13,
+ "search_text": "Searched the 20 advertisers on my Repeat Offenders list that turn up most often, in unreviewed ads. Blocked 13 ads.",
+ "banned": 39,
+ "extra_done": [
+  "Searched the 39 ad accounts banned in this review for ads still waiting in unreviewed and allowed. Blocked 51 ads from 17 of them.",
+  "Blocked 2 ads I had marked as reviewed by mistake earlier in the review."
+ ],
+ "other_blocked": 53,
+ "new_repeat_offenders": [
+  "Nanacum Advisers",
+  "Nelsons Media Solutions",
+  "TodosGamers",
+  "Golden Tree"
+ ],
+ "added": {
+  "blocked-ads": 218,
+  "repeat-offenders": 4,
+  "banned-accounts": 35
+ },
+ "notes": [
+  "40 junk ads led to no-name sites. 35 of those domains were registered in November 2026.",
+  "Six separate ad accounts, each named only with a single \"。\" character, ran six no-name sites with two-word names such as weave-dusk.com and lyric-birch.com. AdSense search can't find a name that is only that one character, so I found each account through its site and banned all six.",
+  "Three accounts banned on December 17 were still serving new ads: LI-01-1126TD3, LI-01-1126TD4 and a WaveG account. Serbia, Slovenia, banned on December 13, was back too. All four were banned again.",
+  "Two ACHK accounts each ran a .online site, and both domains were registered on November 22, 2026.",
+  "lunarcrafted.com and red-sunshine.com, two download pages, were both registered on August 25, 2026."
+ ],
+ "banned_text": "Banned 39 ad accounts: those that showed two or more junk ads, and clear violators on first sight."
+}

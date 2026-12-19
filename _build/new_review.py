@@ -24,7 +24,7 @@ done = [
     f"Blocked {n(r['search_blocked'])} ads."),
 ]
 if r.get("banned"):
-    done.append(f"Banned {pl(r['banned'], 'ad account')} that showed two or more junk ads.")
+    done.append(r.get("banned_text") or f"Banned {pl(r['banned'], 'ad account')} that showed two or more junk ads.")
 done += r.get("extra_done", [])
 total = r["review_blocked"] + r["search_blocked"] + r.get("other_blocked", 0)
 done.append(f"Blocked {n(total)} ads in total. Each one is in my Blocked Ads database with the date and the reason it was blocked.")
