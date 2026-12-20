@@ -8,6 +8,10 @@ HEAD = ('<link rel="stylesheet" href="/assets/db.css?v=3">\n'
         '<script src="/assets/db.js?v=1" defer></script>\n')
 
 
+COFFEE = ('<div class="coffee" style="text-align:center;margin:32px 0 8px;">'
+          '<a href="https://paypal.me/Benspider" target="_blank" rel="nofollow noopener" style="display:inline-block;background:#ffce3a;color:#2b2114;padding:12px 20px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 2px 5px rgba(0,0,0,0.15);">&#9749; Buy me a coffee</a>'
+          '<div style="font-size:13px;color:#777;margin-top:8px;line-height:1.45;">Enjoying the blog? Leave a tip via PayPal &mdash; thank you!</div></div>')
+
 def count(path):
     return len(json.load(open(path, encoding="utf-8")))
 
@@ -130,7 +134,7 @@ for p in POSTS:
            f'<div class="featured-image page-header-image-single" style="margin-bottom:1em"><img src="/{p["slug"]}/{p["og"]}" alt="{html.escape(p["alt"], quote=True)}" width="1200" height="629" style="width:100%;height:auto"/></div>'
            f'<header class="entry-header">'
            f'<h1 class="entry-title" itemprop="headline">{html.escape(p["title"])}</h1>{meta}</header>'
-           f'<div class="entry-content" itemprop="text">{body}</div>'
+           f'<div class="entry-content" itemprop="text">{body}{COFFEE}</div>'
            f'<footer class="entry-meta"><span class="tags-links">Tags: {taglinks(p)}</span></footer></div></article>')
     img = url + p["og"]
     alt = html.escape(p["alt"], quote=True)
