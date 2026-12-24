@@ -53,6 +53,7 @@ if notes:
 # --- Added to the databases (only ones that changed) ---
 DB = [("blocked-ads", "Blocked Ads"), ("repeat-offenders", "Repeat Offenders"), ("banned-accounts", "Banned Ad Accounts"),
       ("blocked-domains", "Blocked Domains"), ("unblockable-domains", "Domains AdSense Won't Block"),
+      ("unblockable-advertisers", "Advertisers AdSense Won't Block"),
       ("authorized-buyers", "Blocked Authorized Buyers")]
 items = []
 for s, name in DB:

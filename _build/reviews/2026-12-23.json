@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-23",
+ "screenshot": "_build/reviews/2026-12-23.jpg",
+ "review_blocked": 153,
+ "searched": 58,
+ "ro_listed": 58,
+ "search_blocked": 22,
+ "search_text": "Searched the 20 advertisers on my daily Repeat Offenders list in unreviewed ads. Blocked 20 ads from 5 of them. Pikoya Ltd had the most, with 11. The weekly check of all 58 advertisers on the search list in allowed ads blocked 2 more.",
+ "banned": 69,
+ "banned_text": "Banned 69 ad accounts: those that showed two or more junk ads, and clear violators on first sight.",
+ "extra_done": [
+  "Searched the ad accounts banned in this review for ads still waiting in unreviewed and allowed. Blocked 74 more ads: 55 unreviewed and 19 allowed."
+ ],
+ "other_blocked": 74,
+ "new_repeat_offenders": [
+  "Hyperia",
+  "Knowledge Breeze",
+  "Seth Media",
+  "VPN Accelerator",
+  "Serial Screener",
+  "Basebone",
+  "360Vuz"
+ ],
+ "added": {
+  "blocked-ads": 249,
+  "repeat-offenders": 7,
+  "banned-accounts": 63,
+  "unblockable-advertisers": 1
+ },
+ "notes": [
+  "The APK download network on numbered subdomains of orbitapk.com, banned on December 21, came back under the same two account names. 8 more of its ads were blocked and both accounts were banned again.",
+  "Four more app download sites used the same numbered-subdomain pattern: appsgpts.com, app4-ai.com, aigifer.com and apps-downloader.com. 12 ads from 6 ad accounts were blocked and all 6 accounts were banned.",
+  "Fake reCAPTCHA pages on payvantae.org and earntrion.org came from three accounts: two named \"[Costa] ... TESTE GABRIEL\" and one named \"CONTA ZUMBI PUSH ATIVA\". All three were banned.",
+  "Fake review sites ran from accounts with date-style names: 250625-2, 251014-4 and 251024-1. All three were banned.",
+  "Retailer offer pages using the Lidl, Primark and Kmart names were blocked, and the accounts behind them were banned for brand impersonation.",
+  "Two more ad accounts named only with a single \"。\" character were banned. They ran canvas-bamboo.com and mist-lemur.com, the same two-word domain pattern banned on December 18 and 21.",
+  "12 blocked ads were phone-bill subscription offers from 9 ad accounts.",
+  "17 blocked ads led to search-arbitrage \"related topics\" and search pages.",
+  "An ad account named Driver updater was banned on December 9 and still shows as banned, but its new driver-updater scareware ads for pchelpsoft.com keep coming in. More of its ads were blocked on December 15, December 18, and 4 more in this review. It is the first entry in the new Advertisers AdSense Won't Block database.",
+  "Six ad accounts banned in earlier reviews were serving ads again and were banned again, including fridgewizardai.com, CONTA ZUMBI PUSH ATIVA and Juliettdate(UA)."
+ ]
+}

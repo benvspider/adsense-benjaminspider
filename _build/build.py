@@ -77,6 +77,14 @@ DBS = [
               "hosting platforms where anyone can put up a site. Junk ads sent through them have to be blocked one ad or "
               "one ad account at a time instead.",
          blurb="Hosting platform domains AdSense refused to let me block, and the reason it gave."),
+    dict(slug="unblockable-advertisers", title="Advertisers AdSense Won't Block", data="unblockable-advertisers.json",
+         cols=[["v", "Advertiser"], ["a", "Ad account"], ["d", "Domain"], ["y", "What its ads are"], ["b", "Banned in review"],
+               ["n", "Ads blocked since the ban"], ["s", "Came back in reviews"], ["l", "Last found"]],
+         text="Advertisers whose Google Ads account I banned, and the Ad review center still shows as banned, but whose new ads "
+              "keep showing up for review anyway. The ban is in place and is not stopping them, so every new ad has to be "
+              "found and blocked one at a time. Ads blocked since the ban counts the ads blocked in later reviews. "
+              "Came back in reviews lists the reviews where its new ads turned up. The counts come from my Blocked Ads database.",
+         blurb="Advertisers still sending ads after their ad account was banned, while the ban still shows as in place."),
     dict(slug="authorized-buyers", title="Blocked Authorized Buyers", data="authorized-buyers.json",
          cols=[["n", "Authorized Buyer"]],
          text="Authorized Buyers blocked from bidding on my ad space. Authorized Buyers are ad networks, trading desks "
