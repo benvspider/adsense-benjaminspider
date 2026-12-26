@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-26",
+ "screenshot": "_build/reviews/2026-12-26.jpg",
+ "review_blocked": 54,
+ "searched": 81,
+ "ro_listed": 58,
+ "search_blocked": 123,
+ "search_text": "Searched all 58 advertisers on my Repeat Offenders list in unreviewed ads. 23 of them had not been part of the daily searches yet and were added today. Blocked 104 ads from 19 advertisers. Hyperia had the most, with 41. Hyperia had never been checked in allowed ads, so I searched there too and blocked 19 more.",
+ "banned": 52,
+ "banned_text": "Banned 52 ad accounts: those that showed two or more junk ads, clear violators on first sight, and accounts that came back after an earlier ban.",
+ "extra_done": [
+  "Searched the ad accounts banned in this review for ads still waiting in unreviewed and allowed. Blocked 21 more ads: 15 unreviewed and 6 allowed."
+ ],
+ "other_blocked": 21,
+ "new_repeat_offenders": [],
+ "added": {
+  "blocked-ads": 198,
+  "banned-accounts": 52,
+  "unblockable-advertisers": 2
+ },
+ "notes": [
+  "Hyperia, added to Repeat Offenders on December 23, had 60 of its fake retailer flyer pages blocked in this review: 41 in unreviewed ads and 19 that had already been allowed. Most ran on folderbode.nl (44), with the rest on prospektmaschine.de, latestspecials.co.za, folderbode.be, fylladiomat.gr, prospektmaschine.at, portavolantino.it and cataloguemate.fr. The five ad accounts with two or more of these ads were banned.",
+  "Two ad accounts banned on December 23 still show as banned, but new ads from them came in for review: FR - film - CLARISSA - CPU (flimin.com) and HK-kudo-MS-57 (short.gamemasha.com, from the Nowbookinghotel network). Both were added to Advertisers AdSense Won't Block.",
+  "Two more accounts from the same Clarissa network were banned: FR_APP_FLIMIN (Clarissa) on flimin.com and HU_FILM (Clarissa) on vimioz.com.",
+  "The Findallapps download network on numbered subdomains of app4-ai.com and downloade.app came back under new numbered account names such as 4A_77_4060 and DD_37_1337. 17 of its ads were blocked and 11 of its accounts were banned.",
+  "Two ad accounts with the names of accounts banned on December 23, SS_94_1009_#app1 and SS_94_1209a, were serving new ads for numbered subdomains of appsgpts.com, showed as not banned, and were banned.",
+  "BuyerGuru fake product-testing review sites came from four more accounts with date-style names: 251022-1, 251024-3, 251105-1 and 251105-3. All four were banned.",
+  "An ad account whose detected advertiser is an insurance group ran a search-arbitrage blog on unlockblogs.com. 6 of its ads were blocked and the account was banned.",
+  "Some domains were only days old when their ads came in: respawnrally.com (registered December 22), sermopackers.com (December 19), inner-scape.net (December 11) and moldi-cenna.life (December 1).",
+  "Two ads used fake buttons: a \"Continue Reading\" button on totsensory.com and a \"Continue\" button on contenall.com.",
+  "Three search-arbitrage pages listed Yahoo as the advertiser: searchpad.com, queryzo.com and searchspecific.com. All three were blocked.",
+  "A paid \"service dog registration\" site was blocked. The US has no official service dog registry."
+ ]
+}
