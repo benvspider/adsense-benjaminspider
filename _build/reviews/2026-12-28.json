@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-28",
+ "screenshot": "_build/reviews/2026-12-28.jpg",
+ "review_blocked": 127,
+ "searched": 81,
+ "ro_listed": 58,
+ "search_blocked": 44,
+ "search_text": "Searched the 58 advertisers on my Repeat Offenders list in unreviewed ads, using 81 search names. Blocked 44 ads from 19 advertisers. Pikoya Ltd had the most, with 9.",
+ "banned": 110,
+ "banned_text": "Banned 110 ad accounts: 78 from the review (accounts that showed two or more junk ads, clear violators on first sight, and accounts that came back after an earlier ban) and 32 behind the ads found in the Repeat Offenders search.",
+ "extra_done": [
+  "Searched the ad accounts banned in this review for ads still waiting in unreviewed and allowed. Blocked 72 more ads: 47 unreviewed and 25 allowed."
+ ],
+ "other_blocked": 72,
+ "new_repeat_offenders": [],
+ "added": {
+  "blocked-ads": 243,
+  "banned-accounts": 110,
+  "unblockable-advertisers": 2
+ },
+ "notes": [
+  "Two ad accounts banned on December 24 still show as banned, but new ads from them came in for review: Prospektmaschine.de (Hyperia's fake flyer pages on prospektmaschine.de) and 4A_37_1_*** (the Findallapps download network on app4-ai.com). Both were added to Advertisers AdSense Won't Block.",
+  "Three ad account names that were banned before served new ads, showed as not banned, and were banned: A_1141_GB (banned December 21, now on ocean-elk.click, registered November 16), \"。\" (now on creek-lily.com, registered December 9) and an account named \"YouTube\".",
+  "The account named \"YouTube\" showed a fake play button with \"Watch the video clip\" in Romanian. The ad led to seovoyage.com, an SEO site registered in January 2026.",
+  "A code-named account, GA_AL/011877/03, ran a fake \"store closing, everything free, just pay shipping\" offer on coppersoul.us. 4 of its ads were blocked in the review and 14 more turned up in the search of banned accounts: 7 unreviewed and 7 already allowed.",
+  "Wally - CabotCove - USA, a made-up clothing brand on bycabotcove.com that was blocked before, had 13 ads blocked: 1 in the review and 12 found after the ban.",
+  "The Miligun code-named account network came back on a borrowed .org domain, calamidad.org, with the same \"choicer-voicer\" game page as before. 9 of its ads were blocked.",
+  "Two more lander domains from the \"Get X - ACC\" account network were blocked: getkeelworks.com, registered December 23, and getnimbleforge.com, registered December 22.",
+  "Some domains were only days old when their ads came in: thecheriots.org (registered December 25, from the Thief Puzzle game account network), getkeelworks.com (December 23), getnimbleforge.com (December 22), creek-lily.com (December 9) and spoolhouselab.com (December 8).",
+  "The search-arbitrage account Digital Media - AnswerDad.com had 6 ads blocked, all for \"Read more\" answer pages on answerdad.com.",
+  "An account named Ghost Management Group ran Maps app install links. 3 were blocked in the review and 6 more had already been allowed."
+ ]
+}
